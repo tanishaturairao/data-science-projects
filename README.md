@@ -1,34 +1,104 @@
-Data Science & AI Projects
+ # Data Science & AI Projects
 
-Five beginner-to-intermediate data science projects completed during the InternCircle Data Science & AI internship, using Python, pandas, matplotlib, seaborn, scikit-learn and Streamlit.
+A collection of five beginner-to-intermediate Data Science and Machine Learning projects completed as part of the **InternCircle Data Science & AI Internship**. These projects demonstrate practical experience in data analysis, data visualization, machine learning, and model deployment using Python.
 
-Author: your name · LinkedIn: your LinkedIn link
+## Projects
 
-Projects
-#	Project	What I did	Key result	Open
-1	Exploratory Data Analysis on Titanic	Cleaned the Titanic dataset (missing ages, deck, duplicates) and compared survival by sex, class and age	Women survived at about 74% vs about 19% for men; survival fell from 63% in 1st class to 24% in 3rd	Colab
-2	Data Visualization	Built a histogram, box plot, bar chart, scatter plot and correlation heatmap on the tips dataset, combined into a 2x2 dashboard	Bill and tip are strongly related (r = 0.68); 70% of bills fall between $10 and $25	Colab
-3	Sales Trend and Customer Churn Analysis	Analysed a generated e-commerce order table: monthly trend, categories, Pareto test, 90-day churn, business brief	Top 10% of customers bring 36% of revenue; December earns 3.1x February	Colab
-4	First ML Classifier	Trained a decision tree to predict Titanic survival, with a baseline, confusion matrix and an overfitting study	79.7% test accuracy vs 59.4% baseline	Colab
-5	Streamlit ML Web App	Deployed the Project 4 model as an interactive web app	Live app	Repo
-Skills shown
-Data cleaning and EDA: missing values, duplicates, groupby, pivot tables, date features
-Visualization: matplotlib, seaborn, colour-blind-friendly palettes, honest axes
-Machine learning: train/test split, baselines, decision trees, accuracy, confusion matrix, MSE, overfitting, cross-validation
-Deployment: joblib model saving, Streamlit app, GitHub and Streamlit Community Cloud
-Communication: a one-page business brief and written takeaways for every analysis
-Notes on the data
-Projects 1, 2 and 4 use public datasets loaded with seaborn (Titanic, tips).
-Project 3 uses a generated (simulated) dataset, so its numbers show the method and not a real business.
-Every result is an association in a small dataset, not proof of cause, and the notebooks state their limitations.
-How to run a notebook
-Click Colab in the table above (or upload the .ipynb file at colab.research.google.com).
-Choose Runtime → Run all.
+| # | Project | Description | Key Result |
+ 
+| 1 | Titanic Exploratory Data Analysis | Cleaned and analyzed the Titanic dataset to identify survival patterns based on gender, age, and passenger class. | Female survival: ~74%; Male survival: ~19%. |
+| 2 | Data Visualization | Created histograms, box plots, bar charts, scatter plots, and correlation heatmaps using the Tips dataset. | Bill and tip correlation: 0.68. |
+| 3 | Sales Trend & Customer Churn Analysis | Analyzed simulated e-commerce data to identify sales trends, customer behavior, and revenue distribution. | Top 10% of customers generated 36% of revenue. |
+| 4 | Machine Learning Classifier | Developed a Decision Tree Classifier to predict Titanic passenger survival. | Achieved 79.7% test accuracy against a 59.4% baseline. |
+| 5 | Streamlit ML Web App | Developed an interactive web application using the trained Titanic survival prediction model. | Interactive ML prediction application. |
 
-To run locally: pip install pandas numpy matplotlib seaborn scikit-learn jupyter, then open the notebook in Jupyter.
+## Tech Stack
 
-Folder structure
+- **Programming Language:** Python
+- **Data Analysis:** Pandas, NumPy
+- **Data Visualization:** Matplotlib, Seaborn
+- **Machine Learning:** Scikit-learn
+- **Web Development:** Streamlit
+- **Model Serialization:** Joblib
+- **Development Environment:** Google Colab, Jupyter Notebook
+- **Version Control:** Git, GitHub
+
+## Skills Demonstrated
+
+- Data Cleaning and Preprocessing
+- Exploratory Data Analysis (EDA)
+- Statistical Analysis
+- Data Visualization
+- Feature Selection and Engineering
+- Machine Learning Model Training
+- Model Evaluation and Cross-Validation
+- Overfitting Analysis
+- Interactive Web Application Development
+- Business Insights and Data Interpretation
+
+## Repository Structure
+
+```text
+Data-Science-AI-Projects/
+│
 ├── project-1-titanic-eda/
+│   └── titanic_eda.ipynb
+│
 ├── project-2-data-visualization/
+│   └── data_visualization.ipynb
+│
 ├── project-3-sales-churn-analysis/
-└── project-4-ml-classifier/
+│   └── sales_churn_analysis.ipynb
+│
+├── project-4-ml-classifier/
+│   └── titanic_ml_classifier.ipynb
+│
+├── project-5-streamlit-app/
+│   └── README.md
+│
+└── README.md
+```
+
+## Installation & Setup
+
+Clone the repository:
+
+```bash
+git clone https://github.com/your-username/your-repository-name.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd your-repository-name
+```
+
+Install the required dependencies:
+
+```bash
+pip install pandas numpy matplotlib seaborn scikit-learn streamlit joblib jupyter
+```
+
+## Running the Projects
+
+1. Open the required project folder.
+2. Open the `.ipynb` notebook using Jupyter Notebook or Google Colab.
+3. Install the required dependencies.
+4. Execute the notebook cells sequentially or select **Runtime → Run all** in Google Colab.
+
+## Dataset Information
+
+- Projects 1, 2, and 4 use publicly available Titanic and Tips datasets accessed through Seaborn.
+- Project 3 uses a generated (simulated) e-commerce dataset for analytical practice.
+- Project 5 uses the trained machine learning model developed in Project 4.
+
+**Note:** The results obtained from the simulated dataset are illustrative and do not represent actual business performance. Analytical findings indicate associations and should not be interpreted as proof of causation.
+
+## Acknowledgements
+
+I sincerely thank **InternCircle** for providing the opportunity to gain practical experience in Data Science and Artificial Intelligence through hands-on projects.
+
+This internship helped strengthen my technical skills and understanding of data analysis, visualization, machine learning, and model deployment.
+
+ 
+*Completed as part of the InternCircle Data Science & AI Internship.*
